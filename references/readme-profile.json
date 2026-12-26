@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 160｜Expressive Pen-and-wash Illustration: redraws the most recognisable subject of a photo as an expressive pen-and-wash illustration — free, loose, sketch-like ink or fineliner lines with searching, repeated and unclosed strokes, then a few touches of transparent watercolour and simplified colour patches in 2–4 lively, brightened colours from the photo — one small, clear focal point with almost no background and very large whitespace, plus a few quiet words. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-160 or asks for loose ink-and-watercolour, urban-sketch or pen-and-wash illustration from a photo.",
-  "short_description": "松线淡彩留白志：用松散的速写墨线和几笔透明水彩，把照片主角画成一小幅钢笔淡彩",
+  "short_description": "断续细墨线·透明水彩·旅行速写本：用松散的速写墨线和几笔透明水彩，把照片主角画成一小幅钢笔淡彩",
   "zh-CN": {
-    "name": "松线淡彩留白志",
+    "name": "断续细墨线·透明水彩·旅行速写本",
+    "old_name": "松线淡彩留白志",
+    "open": "细墨线勾到半路就松手，纸面只轻扫几抹透明淡彩，沉重的夜色和剪影也轻巧透亮。",
+    "points": [
+      {
+        "title": "野花缩成几滴水彩点",
+        "text": "银色跑车那张，细墨线只勾实了车身，车前野花缩成右下角几滴橙黄水彩点。眼睛先被硬朗的车身抓住，再顺着滑到那几点橙黄，车前不堵了，颜色却还对得上原图的花。",
+        "sample": "sample-05.png"
+      },
+      {
+        "title": "只画两段弧线的前轮",
+        "text": "推向日葵的老人那张，前轮只画实了上半圈和着地一小段，下半圈两侧淡得几乎融进纸白。靠这两段弧线和轮下淡影，眼睛自己就能把圆补全，纸白透进来，整辆铁车就不压手了。",
+        "sample": "sample-06.png"
+      }
+    ],
+    "trick": "记住八个字：「线不封口，色不填满」。勾线留着断口和打稿的寻找线，颜色只挑两三种调浅轻扫，背景干脆放空。拿这招画碗水彩热面也灵，桌面留空，勾几笔断续面线、点一抹红汤就够。",
+    "trick_prompt": "钢笔淡彩速写，松散断续细墨线勾勒主体，留寻找线和未闭合缺口；取两三种提亮透明水彩局部轻扫晕染，背景大面积留白。",
+    "when": "雪夜亮灯的街角小店、推着花车的路人，或是逆光水面上一只游过的天鹅。",
     "tagline": "用松散的速写墨线和几笔透明水彩，把照片主角画成一小幅钢笔淡彩。",
     "look": "照片里最好认的主体用自由、松散、带速写感的墨线或针管笔勾出来，保留寻找线、重复线和没闭合的笔画，局部略夸张。之后只在重点处点上几笔透明水彩和概括的色块，环境几乎不画。颜色从照片里取 2–4 种最有情绪的颜色，提亮去灰，主体颜色明确，其余迅速变淡。主体小，四周大片留白，留白里只有少量安静的字。",
     "traits": [
