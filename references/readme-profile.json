@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 160｜Expressive Pen-and-wash Illustration: redraws the most recognisable subject of a photo as an expressive pen-and-wash illustration — free, loose, sketch-like ink or fineliner lines with searching, repeated and unclosed strokes, then a few touches of transparent watercolour and simplified colour patches in 2–4 lively, brightened colours from the photo — one small, clear focal point with almost no background and very large whitespace, plus a few quiet words. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-160 or asks for loose ink-and-watercolour, urban-sketch or pen-and-wash illustration from a photo.",
+  "skill_description": "XXD Panel 160｜Broken Fine Ink Lines · Clear Watercolour · Travel Sketchbook: redraws the most recognisable subject of a photo as an expressive pen-and-wash illustration — free, loose, sketch-like ink or fineliner lines with searching, repeated and unclosed strokes, then a few touches of transparent watercolour and simplified colour patches in 2–4 lively, brightened colours from the photo — one small, clear focal point with almost no background and very large whitespace, plus a few quiet words. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-160 or asks for loose ink-and-watercolour, urban-sketch or pen-and-wash illustration from a photo. Formerly Expressive Pen-and-wash Illustration.",
   "short_description": "断续细墨线·透明水彩·旅行速写本：用松散的速写墨线和几笔透明水彩，把照片主角画成一小幅钢笔淡彩",
   "zh-CN": {
     "name": "断续细墨线·透明水彩·旅行速写本",
@@ -41,7 +41,24 @@
     ]
   },
   "en": {
-    "name": "Expressive Pen-and-wash Illustration",
+    "name": "Broken Fine Ink Lines · Clear Watercolour · Travel Sketchbook",
+    "old_name": "Expressive Pen-and-wash Illustration",
+    "open": "Fine ink lines loosen before they close. A few light washes of transparent colour skim the paper, keeping even the heavy night tones and silhouettes airy.",
+    "points": [
+      {
+        "title": "Wildflowers reduced to watercolour dots",
+        "text": "In the silver sports car image, the fine ink lines settle only on the body; the wildflowers in front shrink to a few orange-yellow watercolour dots in the lower right. Your eye catches the car's firm shape first, then slides to those dots. The space in front of the car stays open, while the colour still echoes the flowers in the original image.",
+        "sample": "sample-05.png"
+      },
+      {
+        "title": "A front wheel in two arcs",
+        "text": "In the image of the person with the sunflowers, only the upper half of the front wheel and a small section touching the ground are drawn firmly; both sides of the lower half fade almost into the paper white. Those two arcs and the faint shadow beneath the wheel are enough for your eye to complete the circle. Paper white comes through, so the whole bicycle feels lighter in the drawing.",
+        "sample": "sample-06.png"
+      }
+    ],
+    "trick": "Remember: “Leave gaps in the lines; don't fill in all the colour.” Let the lines break and keep a few searching strokes. Choose just two or three colours, lighten them, and skim them on in loose washes; leave most of the background blank. This works for a bowl of hot noodles in watercolour, too: leave the tabletop blank, sketch a few broken lines for the noodles, and add one touch of red broth.",
+    "trick_prompt": "Pen and wash sketch, loose broken fine ink lines outlining the subject, with searching strokes and open gaps; choose two or three lightened transparent watercolours and apply them in a few light washes to selected areas; leave most of the background blank.",
+    "when": "A corner shop lit up on a snowy night, someone pushing a flower cart, or a swan swimming across water in backlight.",
     "tagline": "Sketches the star of your photo in loose ink lines with a few strokes of transparent watercolour.",
     "look": "The most recognisable subject is drawn in free, loose, sketch-like ink or fineliner lines that keep their searching strokes, repeats and open ends, with a little exaggeration here and there. Then only a few touches of transparent watercolour and simple colour patches go on the key areas, and the surroundings are barely drawn. Two to four of the photo's most expressive colours are brightened; the subject's colour is clear and the rest fades quickly. The subject is small in a wide white space that holds only a few quiet words.",
     "traits": [
@@ -63,12 +80,29 @@
     ]
   },
   "ja": {
-    "name": "自由な線と淡彩の余白",
-    "tagline": "ゆるいスケッチの線と透明水彩の数筆で、写真の主役を小さなペン淡彩画にします。",
+    "name": "途切れる細い墨線・透明水彩・旅のスケッチブック",
+    "old_name": "自由な線と淡彩の余白",
+    "open": "細い墨線は描き切る前にふっとほどけ、紙には透明な淡彩をほんの数筆、軽くのせます。重たい夜の色やシルエットまで、軽やかに透けて見えます。",
+    "points": [
+      {
+        "title": "野の花を数滴の彩りに",
+        "text": "銀色のスポーツカーの絵では、細い墨線で車体をしっかり描き、車の前の野花は右下に橙色と黄色の水彩の点を数個置くほどに縮めています。まず車体のシャープな形に目が留まり、そこから橙色へすっと流れるので、車の前が詰まって見えません。花の色も元の写真の印象をきちんと残しています。",
+        "sample": "sample-05.png"
+      },
+      {
+        "title": "前輪は2つの弧だけ",
+        "text": "ひまわりを自転車で運ぶ人の絵では、前輪は上側の弧と、地面に触れる短い弧だけをはっきり描き、下半分の左右は紙の白に溶けるほど薄くしています。2つの弧と車輪の下の淡い影だけで、目が自然に円を補ってくれます。紙の白が透けるので、自転車全体も重たく見えません。",
+        "sample": "sample-06.png"
+      }
+    ],
+    "trick": "覚えるのは「線は閉じず、色は塗りきらない」。輪郭には、閉じていない部分や形を探る線を残し、色は2、3色を選んで薄く軽くのせます。背景は思い切って空けておきます。この方法は、水彩で熱い麺の丼を描くときにも使えます。テーブルの面は空けておき、途切れた線で麺を数本描き、赤いスープをひと刷毛置けば十分です。",
+    "trick_prompt": "ペンと淡彩のスケッチ。ゆるく途切れる細い墨線で主役を描き、形を探る線と閉じていない部分を残す。2、3色を選び、明るく薄めた透明水彩を部分的に軽くぼかしながらのせる。背景は広く白く残す。",
+    "when": "雪の夜に明かりがともる街角の小さな店、花を載せた自転車を押す人、逆光の水面を泳ぐ白鳥を描くとき。",
+    "tagline": "写真の主役を、ラフな墨のスケッチ線と透明水彩を数筆使って、小さなペンと淡彩のスケッチに仕上げます。",
     "look": "写真でいちばん目立つ主役を、自由でゆるいスケッチ風のインクやドローイングペンの線で描きます。探り線や重ね線、閉じない線を残し、ところどころ少し誇張します。そのあと要所にだけ透明水彩と大まかな色面を数筆置き、周囲はほとんど描きません。色は写真の中で気持ちが伝わる二〜四色を明るく整え、主役の色ははっきり、それ以外はすぐ淡くなります。主役は小さく、広い余白には静かな言葉が少しだけ入ります。",
     "traits": [
-      "ペン淡彩",
-      "ゆるいインク線",
+      "ペンと淡彩",
+      "ラフな墨線",
       "透明水彩",
       "ひとつの焦点",
       "大きな余白"
@@ -85,15 +119,32 @@
     ]
   },
   "ko": {
-    "name": "느슨한 펜선과 담채 여백",
-    "tagline": "느슨한 스케치 먹선과 투명 수채 몇 붓으로 사진 속 주인공을 작은 펜 담채화로 그립니다.",
+    "name": "끊긴 가는 먹선 · 투명 수채 · 여행 스케치북",
+    "old_name": "느슨한 펜선과 담채 여백",
+    "open": "가는 먹선은 끝까지 잇지 않고, 종이 위에는 투명한 옅은 색을 몇 번만 살짝 쓸어요. 묵직한 밤 풍경과 실루엣도 가볍고 환하게 보여요.",
+    "points": [
+      {
+        "title": "야생화는 수채 점 몇 개로",
+        "text": "은색 스포츠카 그림을 보면, 먹선은 차체만 또렷하게 잡고 차 앞 야생화는 오른쪽 아래에 주황빛과 노란빛 수채 점 몇 개로 줄였어요. 먼저 단단한 차체가 눈에 들어오고, 시선이 그 점들로 미끄러지듯 이어져요. 차 앞이 답답해 보이지 않으면서도 원래 사진 속 꽃의 색과도 잘 어울려요.",
+        "sample": "sample-05.png"
+      },
+      {
+        "title": "호를 두 군데만 그린 앞바퀴",
+        "text": "해바라기를 싣고 가는 사람 그림에서는 앞바퀴의 위쪽 반 바퀴와 땅에 닿는 짧은 부분만 또렷하게 그렸어요. 아래쪽 양옆은 종이 바탕에 거의 녹아들 만큼 흐려요. 이 두 호와 바퀴 아래의 옅은 그림자만으로도 눈은 원을 저절로 채워요. 종이 바탕이 드러나서 자전거 전체가 묵직해 보이지 않아요.",
+        "sample": "sample-06.png"
+      }
+    ],
+    "trick": "짧은 원칙 하나만 기억해요. '선은 닫지 않기, 색은 다 채우지 않기'. 선을 그을 때는 틈과 형태를 찾아본 흔적을 남겨요. 색은 두세 가지를 골라 연하게 풀어 살짝만 얹고, 배경은 과감히 비워 둬요. 수채화로 뜨거운 국수 한 그릇을 그릴 때도 잘 맞아요. 식탁은 비워 두고, 끊긴 면발 선 몇 개와 붉은 국물 한 번만 찍으면 충분해요.",
+    "trick_prompt": "펜과 담채 스케치, 느슨하고 끊긴 가는 먹선으로 대상을 그리며 형태를 찾는 선과 닫히지 않은 틈을 남김; 두세 가지 색을 골라 투명한 수채 물감을 밝고 연하게 풀어 일부에만 가볍게 얹고 번지게 함, 배경은 넓게 비워 둠.",
+    "when": "눈 내리는 밤 불이 켜진 길모퉁이 가게, 꽃 수레를 밀고 가는 사람, 또는 역광을 받은 물 위를 헤엄치는 백조 한 마리.",
+    "tagline": "느슨한 먹선 몇 가닥과 투명한 수채 물감 몇 번으로 사진 속 주인공을 작은 펜 담채화로 그려요.",
     "look": "사진에서 가장 알아보기 쉬운 주인공을 자유롭고 느슨한 스케치풍 먹선이나 드로잉펜 선으로 그립니다. 더듬는 선, 겹친 선, 닫히지 않은 획을 그대로 두고 군데군데 조금 과장합니다. 그다음 중요한 곳에만 투명 수채와 단순한 색면을 몇 번 얹고, 주변은 거의 그리지 않습니다. 색은 사진에서 감정이 잘 드러나는 두세 가지, 많게는 네 가지를 밝게 다듬어, 주인공 색은 또렷하게 두고 나머지는 금방 옅어집니다. 주인공은 작고, 넓은 여백에는 조용한 글이 조금만 들어갑니다.",
     "traits": [
-      "펜 담채",
+      "펜과 담채",
       "느슨한 먹선",
       "투명 수채",
       "하나의 초점",
-      "아주 넓은 여백"
+      "넓은 여백"
     ],
     "good": [
       "자세가 분명한 사람과 동물: 책 읽는 사람, 기지개 켜는 고양이, 산책하는 어르신",
@@ -107,15 +158,32 @@
     ]
   },
   "ar": {
-    "name": "خطوط حبر حرة وألوان مائية خفيفة",
-    "tagline": "يرسم بطل صورتك بخطوط حبر حرة كالاسكتش مع لمسات قليلة من الألوان المائية الشفافة.",
+    "name": "خطوط حبر رفيعة غير مغلقة · ألوان مائية شفافة · دفتر رسوم السفر",
+    "old_name": "خطوط حبر حرة وألوان مائية خفيفة",
+    "open": "ترسم خطوط الحبر الرفيعة جزءاً من الشكل ثم تتوقف. تمرّ على الورق لمسات قليلة وخفيفة من الألوان المائية الشفافة، فيبدو الليل الداكن والصورة الظلية خفيفين ومضيئين.",
+    "points": [
+      {
+        "title": "زهور برية في قطرات لونية",
+        "text": "في صورة السيارة الرياضية الفضية، ترسم الخطوط الرفيعة هيكل السيارة بوضوح، بينما تتقلّص الزهور البرية أمامها إلى بضع قطرات من الألوان المائية، برتقالية وصفراء، في أسفل يمين الصورة. تلتقط العين أولاً صلابة هيكل السيارة، ثم تنزلق إلى تلك القطرات؛ فلا تبدو المساحة أمام السيارة مزدحمة، مع بقاء ألوان الزهور متوافقة مع الصورة الأصلية.",
+        "sample": "sample-05.png"
+      },
+      {
+        "title": "قوسان فقط للعجلة الأمامية",
+        "text": "في صورة الشخص الذي يدفع دراجة محمّلة بعباد الشمس، لا تُرسم العجلة الأمامية بوضوح إلا في نصفها العلوي وفي جزء صغير من محيطها عند ملامسة الأرض؛ أما جانبا نصفها السفلي فيكادان يذوبان في بياض الورق. بهذين القوسين والظل الخفيف تحت العجلة، تكمل العين الدائرة من تلقاء نفسها. يتسرّب بياض الورق إلى الرسم، فتبدو الدراجة كلها أخف.",
+        "sample": "sample-06.png"
+      }
+    ],
+    "trick": "احفظ هذه العبارة القصيرة: «لا تُغلق الخط، ولا تملأ اللون». اترك في الخطوط فجوات وآثار البحث الأولية، واختر لونين أو ثلاثة فقط، خفّفها ومرّرها بخفة على أجزاء محددة. واترك معظم الخلفية بيضاء. تنجح هذه الطريقة أيضاً في رسم وعاء من المعكرونة الساخنة بالألوان المائية: اترك سطح الطاولة فارغاً، وارسم المعكرونة ببضعة خطوط متقطعة، ثم أضف لمسة حمراء للمرق.",
+    "trick_prompt": "رسم سريع بالحبر وألوان مائية خفيفة، خطوط حبر رفيعة ومتحررة ومتقطعة ترسم العنصر الرئيسي، مع إبقاء خطوط الاستكشاف والفجوات غير المغلقة؛ استخدم لونين أو ثلاثة من الألوان المائية الشفافة والفاتحة، ومرّرها بخفة على أجزاء محددة لتذوب أطرافها، واترك معظم الخلفية بيضاء.",
+    "when": "متجر صغير عند زاوية شارع مضاء في ليلة ثلجية، أو شخص يدفع عربة زهور، أو بجعة تسبح على سطح ماء في مواجهة الضوء الخلفي.",
+    "tagline": "يرسم العنصر الرئيسي في صورتك كلوحة صغيرة بالحبر وألوان مائية خفيفة، بخطوط حبر حرة وبضع لمسات من الألوان المائية الشفافة.",
     "look": "يُرسم أوضح عنصر في الصورة بخطوط حبر أو قلم دقيق حرة ومتراخية كالاسكتش، تحتفظ بخطوط البحث والتكرار والنهايات المفتوحة، مع مبالغة خفيفة هنا وهناك. ثم لا تُضاف إلا لمسات قليلة من الألوان المائية الشفافة وبقع لونية مبسّطة على المواضع المهمة، ويكاد المحيط لا يُرسم. تُفتَّح من الصورة لونان إلى أربعة من أكثر ألوانها تعبيراً، فيبقى لون العنصر واضحاً ويخفت الباقي سريعاً. العنصر صغير وسط فراغ أبيض واسع لا يحمل إلا كلمات هادئة قليلة.",
     "traits": [
-      "حبر وألوان مائية",
+      "حبر وألوان مائية خفيفة",
       "خطوط حبر حرة",
       "ألوان مائية شفافة",
       "نقطة تركيز واحدة",
-      "فراغ واسع جداً"
+      "مساحة بيضاء واسعة"
     ],
     "good": [
       "أشخاص وحيوانات في وضعيات واضحة: شخص يقرأ، قطة تتمطّى، مسنّ يتمشى",

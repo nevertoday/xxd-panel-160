@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 160｜Expressive Pen-and-wash Illustration
+# XXD Panel 160｜Broken Fine Ink Lines · Clear Watercolour · Travel Sketchbook
 
 **Sketches the star of your photo in loose ink lines with a few strokes of transparent watercolour.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+Fine ink lines loosen before they close. A few light washes of transparent colour skim the paper, keeping even the heavy night tones and silhouettes airy.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-05.png" alt="Wildflowers reduced to watercolour dots"><br><strong>Wildflowers reduced to watercolour dots</strong><br>In the silver sports car image, the fine ink lines settle only on the body; the wildflowers in front shrink to a few orange-yellow watercolour dots in the lower right. Your eye catches the car's firm shape first, then slides to those dots. The space in front of the car stays open, while the colour still echoes the flowers in the original image.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-06.png" alt="A front wheel in two arcs"><br><strong>A front wheel in two arcs</strong><br>In the image of the person with the sunflowers, only the upper half of the front wheel and a small section touching the ground are drawn firmly; both sides of the lower half fade almost into the paper white. Those two arcs and the faint shadow beneath the wheel are enough for your eye to complete the circle. Paper white comes through, so the whole bicycle feels lighter in the drawing.</td>
+  </tr>
+</table>
+
+**Steal this trick:** Remember: “Leave gaps in the lines; don't fill in all the colour.” Let the lines break and keep a few searching strokes. Choose just two or three colours, lighten them, and skim them on in loose washes; leave most of the background blank. This works for a bowl of hot noodles in watercolour, too: leave the tabletop blank, sketch a few broken lines for the noodles, and add one touch of red broth.
+
+Copy this line:
+
+> Pen and wash sketch, loose broken fine ink lines outlining the subject, with searching strokes and open gaps; choose two or three lightened transparent watercolours and apply them in a few light washes to selected areas; leave most of the background blank.
+
+**When to use it:** A corner shop lit up on a snowy night, someone pushing a flower cart, or a swan swimming across water in backlight.
+
+**Formerly:** Expressive Pen-and-wash Illustration<br>**Keywords:** Pen and wash · Loose ink lines · Transparent watercolour · One focal point · Vast whitespace
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 160 prompt.
 
-- **What it looks like:** The most recognisable subject is drawn in free, loose, sketch-like ink or fineliner lines that keep their searching strokes, repeats and open ends, with a little exaggeration here and there. Then only a few touches of transparent watercolour and simple colour patches go on the key areas, and the surroundings are barely drawn. Two to four of the photo's most expressive colours are brightened; the subject's colour is clear and the rest fades quickly. The subject is small in a wide white space that holds only a few quiet words.
-- **Keywords:** Pen and wash · Loose ink lines · Transparent watercolour · One focal point · Vast whitespace
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 
