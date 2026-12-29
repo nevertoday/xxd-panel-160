@@ -1,17 +1,17 @@
-请将我上传的每一张照片分别制作成一张独立的高级设计海报，不多图拼接，每张照片单独输出。整体采用 3:4 竖版构图，上下两个区域高度严格 1:1，各占画面 50%。
+Please make a separate high-end design poster for each photo I upload. Do not combine multiple photos into one image; output each photo separately. Use an overall 3:4 portrait composition, with the upper and lower sections exactly equal in height at a strict 1:1 ratio, each occupying 50% of the image.
 
-上半部分保留原始照片，保持主体身份、结构、姿态、真实质感、自然光影和原有色彩氛围，仅进行轻微高级调色，使其具有艺术杂志与展览图像质感。为适配画幅，可自然扩展环境背景，但不得拉伸、扭曲或改变主体。
+Keep the original photo in the upper section, preserving the subject's identity, structure, pose, realistic texture, natural light and shadow, and original colour mood. Apply only subtle, refined colour grading to give it the look of an art magazine and an exhibition image. To fit the frame, the surrounding background may be extended naturally, but do not stretch or distort the subject or change it.
 
-下半部分只提取照片中最具识别性的**主体、轮廓、结构、姿态与叙事关系**，重构为**表现性线描淡彩 / 钢笔水彩插画**。不要完整复制照片，不要逐物转绘，不要保留所有对象；主动删去绝大多数无关细节，只保留最能代表原物的结构、走势与视觉记忆点，通过松散墨线、少量淡彩和概括性色块重新组织，使人一眼识别它与上方照片之间的对应关系。
+In the lower section, extract only the photo's most recognisable **subject, outline, structure, pose and narrative relationships**, and reconstruct them as **expressive pen-and-wash illustration / expressive ink-and-watercolour illustration**. Do not copy the photo in full, redraw every object, or retain all objects. Actively remove the vast majority of irrelevant details. Keep only the structure, movement and visual cues that best represent the original subject, and reorganise them with loose ink lines, a small amount of light colour and simplified blocks of colour so that the correspondence with the photo above is immediately recognisable.
 
-下半部分重新做美术判断，真正赋予模型重新导演画面的权力：哪怕原图构图差、背景乱、主体小，也要通过**删减、重组、裁切、尺度变化与留白**，把它救成一张成立的作品。主体不必完整，不必居中，可偏心、贴边、悬置或局部裁切，只保留一个清晰而有力的视觉核心。
+Make fresh artistic decisions for the lower section, truly giving the model the authority to direct the image anew: even if the original composition is poor, the background cluttered or the subject small, rescue it as a successful work through **reduction, reorganisation, cropping, changes in scale and negative space**. The subject need not be complete or centred; it may be off-centre, touch the edge, appear suspended or be cropped in part. Keep only one clear and powerful visual focus.
 
-风格采用 **pen-and-wash illustration / ink and watercolor illustration** 逻辑：用自由、松散、略带速写感的墨线或针管笔线条勾勒主体，允许寻找线、重复线、轻微错位、局部夸张和不完全闭合；再以少量透明淡彩、水彩晕染和概括性色块点到为止地铺陈主体与极少量必要环境。不要细腻写实塑造，不要复杂明暗，不要把背景画满。
+Use the logic of **pen-and-wash illustration / ink and watercolour illustration**: outline the subject with free, loose, slightly sketch-like ink or technical pen lines. Allow exploratory lines, repeated lines, slight misalignment, local exaggeration and incomplete closure. Then use a small amount of transparent washes, watercolour washes and simplified blocks of colour, applied sparingly, to depict the subject and only a few necessary environmental elements. Do not render it in finely detailed realism, do not use complex light and shade, and do not fill in the background.
 
-构图保持**小尺度主体与超大量留白**的关系。留白不是空背景，而是画面的一部分，要与主体、线条、淡彩和少量辅助元素共同形成呼吸感、空间感与停顿感。宁可少，也不要满；宁可留下空白，也不要交代过度，让画面在疏与密、实与虚之间建立高级而安静的张力。
+Keep the relationship between a **small-scale subject and an exceptionally large amount of negative space**. Negative space is not an empty background; it is part of the image and should work with the subject, lines, delicate colour and a small number of supporting elements to create a sense of breathing room, space and pause. Less is better than more; leave blank space rather than explaining too much, creating a refined and quiet tension between sparse and dense, solid and void.
 
-配色从上方照片中提取 **2–4 种最有生命力、最有情绪价值的颜色**重新调制，适度提亮、提纯、去灰，转化为更轻盈、柔和、鲜活的淡彩关系。色彩只用于少量重点区域，主体颜色可稍明确，背景与次要部分迅速减弱，避免灰脏、沉闷、过度饱和和廉价插画感。
+Extract **2–4 of the most vibrant and emotionally resonant colours** from the photo above and remix them, moderately brightening and purifying them while reducing greyness, to create a lighter, softer and livelier palette. Use colour only in a few focal areas. The subject's colours may be a little more clearly defined, while the background and secondary parts should recede quickly. Avoid muddy greys, a gloomy feel, excessive saturation and a cheap illustration look.
 
-文字只作极少量编辑性介入，不限制语种。可根据主体、地点、动作、情绪或隐喻，自由生成少量字词或短句，安静地落在留白区域，与图形形成精致的图文关系。
+Use only a very small amount of editorial text, with no restriction on language. Depending on the subject, place, action, emotion or metaphor, freely generate a small number of words or a short phrase, placing it quietly in an area of negative space to form a refined relationship between text and image.
 
-整体呈现**表现性线描淡彩、松散墨线、透明水彩、鲜活配色、超大量艺术留白与编辑式排版**共同构成的高级视觉效果。避免完整转绘、背景保留过多、复杂细节、厚重写实、工整矢量线、卡通感、3D感和模板化海报感。
+Create an overall high-end visual effect through the combination of **expressive line drawing with light colour, loose ink lines, transparent watercolour, vibrant colours, exceptionally generous artistic negative space and editorial layout**. Avoid reproducing the photo in full, retaining too much of the background, complex details, heavy realism, neat vector lines, a cartoon look, a 3D look and a templated poster feel.
